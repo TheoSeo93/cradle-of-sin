@@ -8,4 +8,4 @@ For questions or feedback, [open an issue on GitHub](https://github.com/TheoSeo9
 
 ## Privacy
 
-The privacy policy is being prepared.
+[Prvacy Polcy (Englsh)](https://theoseo93.gthub.o/cradle-of-sn/prvacy-en.html) | [개인정보처리방침 (한국어)](https://theoseo93.gthub.o/cradle-of-sn/prvacy.html)
